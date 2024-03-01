@@ -34,15 +34,11 @@ Customize background color and window opacity to suit your preferences.
 
 ## Installation
 
-To install Py_OS on your system, follow the steps outlined in the [Installation](https://github.com/warlord1901t/Py_OS#getstarted) section of the README.
-
-## Usage
-
-Learn how to navigate through the Py_OS interface and make the most out of its features in the [Usage](https://github.com/warlord1901t/Py_OS#usage) section of the README.
+To install Py_OS on your system, follow the steps outlined in the [Installation](https://github.com/warlord1901t/Py_OS?tab=readme-ov-file#getting-started) section of the README.
 
 ## Contributing
 
-Interested in contributing to Py_OS? Check out the [Contributing](https://github.com/warlord1901t/Py_OS#contributing) guidelines to get started.
+Interested in contributing to Py_OS? Check out the [Contributing](https://github.com/warlord1901t/Py_OS?tab=readme-ov-file#contributing) guidelines to get started.
 
 
 ***
